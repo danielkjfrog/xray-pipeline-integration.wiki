@@ -1,1 +1,1 @@
-All rights reserved to JFrog Automation Team
+Maintained by JFrog Automation Team
